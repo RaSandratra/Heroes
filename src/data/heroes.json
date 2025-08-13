@@ -1,0 +1,68 @@
+{
+  "characters": [
+    {
+      "id": 1,
+      "name": "Spider-Man",
+      "realName": "Peter Parker",
+      "universe": "Earth-616",
+      "power": "Web-slinging, Spider-sense, Super strength",
+      "description": "Friendly neighborhood Spider-Man with incredible agility and web-slinging abilities."
+    },
+    {
+      "id": 2,
+      "name": "Iron Man",
+      "realName": "Tony Stark",
+      "universe": "Earth-616",
+      "power": "Powered armor suit, Genius intellect",
+      "description": "Billionaire genius inventor in a high-tech armored suit."
+    },
+    {
+      "id": 3,
+      "name": "Captain America",
+      "realName": "Steve Rogers",
+      "universe": "Earth-616",
+      "power": "Super soldier serum, Shield mastery",
+      "description": "Super soldier and natural leader with an indestructible shield."
+    },
+    {
+      "id": 4,
+      "name": "Black Widow",
+      "realName": "Natasha Romanoff",
+      "universe": "Earth-616",
+      "power": "Master spy, Combat expertise",
+      "description": "Elite spy and assassin with unmatched combat skills."
+    },
+    {
+      "id": 5,
+      "name": "Black Panther",
+      "realName": "T'Challa",
+      "universe": "Earth-616",
+      "power": "Vibranium suit, Enhanced abilities",
+      "description": "King of Wakanda with enhanced abilities and advanced technology."
+    },
+    {
+      "id": 6,
+      "name": "Doctor Strange",
+      "realName": "Stephen Strange",
+      "universe": "Earth-616",
+      "power": "Mystic arts, Reality manipulation",
+      "description": "Master of the mystic arts and Sorcerer Supreme."
+    },
+    {
+      "id": 7,
+      "name": "Scarlet Witch",
+      "realName": "Wanda Maximoff",
+      "universe": "Earth-616",
+      "power": "Reality alteration, Chaos magic",
+      "description": "Powerful mutant with reality-altering chaos magic abilities."
+    },
+    {
+      "id": 8,
+      "name": "Hulk",
+      "realName": "Bruce Banner",
+      "universe": "Earth-616",
+      "power": "Incredible strength, Gamma radiation",
+      "description": "Scientist who transforms into an incredibly strong green giant."
+    }
+  ]
+}
